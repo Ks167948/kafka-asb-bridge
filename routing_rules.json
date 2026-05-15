@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "kafka_topic": "orders",
+      "destination_type": "queue",
+      "destination_name": "orders-queue",
+      "transformer": "default",
+      "filters": []
+    },
+    {
+      "kafka_topic": "payments",
+      "destination_type": "topic",
+      "destination_name": "payments-topic",
+      "transformer": "default",
+      "filters": []
+    },
+    {
+      "kafka_topic": "inventory",
+      "destination_type": "queue",
+      "destination_name": "inventory-queue",
+      "transformer": "default",
+      "filters": []
+    }
+  ],
+  "default": {
+    "destination_type": "queue",
+    "destination_name": "default-queue",
+    "transformer": "default"
+  }
+}
